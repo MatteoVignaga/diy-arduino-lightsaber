@@ -28,3 +28,4 @@ cfr.
 - https://forum.arduino.cc/t/lightsaber-sound-synthesis/424537
 - https://www.reddit.com/r/arduino/comments/1863vjv/arduino_lightsaber_soundboard/
 - https://en.wikipedia.org/wiki/Mains_hum
+- https://github.com/AlexGyver/EnglishProjects/tree/master/GyverSaber
