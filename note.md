@@ -22,10 +22,17 @@ oppure generare una forma d'onda semplice (quadrata, pwm, triangolo), provando c
 
 e poi si modulano volume (potendo) e frequenza (banale) in funzione dell'accelerometria
 
-MV: okay allora faccio un ordine per sensore e speaker, così posso iniziare a scrivere la parte un po' più complessa del codice, visto che si testa facilmente scuotendo la breadboard su cui metto le cose. 
+MV: okay allora faccio un ordine per sensore e speaker, così posso iniziare a scrivere la parte un po' più complessa del codice, visto che si testa facilmente scuotendo la breadboard su cui metto le cose.
 
-Però al momento ho un dubbio, gli speaker che vedo online richiedono 1-3W, che con i 3V*12mA dei pin è impossibile fornirgli, serve sempre un amplificatore. \
-I buzzer piezo invece funzionano direttamente con le board, ma sto avendo problemi ad avere un suono "basso" con le analogWrite. Con tone() sembra più semplice, ma il suono è molto differente dall'hum a cui miriamo, farò altri tentativi. \
+ATRENT: esatto, intanto vediamo come usare i dati accelerometrici
+
+MV: Però al momento ho un dubbio, gli speaker che vedo online richiedono 1-3W, che con i 3V*12mA dei pin è impossibile fornirgli, serve sempre un amplificatore.
+I buzzer piezo invece funzionano direttamente con le board, ma sto avendo problemi ad avere un suono "basso" con le analogWrite. Con tone() sembra più semplice, ma il suono è molto differente dall'hum a cui miriamo, farò altri tentativi.
+
+ATRENT: non analogWrite() ma digitalWrite() e sleep() in modo da scendere fino ai 30-40Hz, probabilmente si può fare con uno scheduler (quindi eliminando sleep)
+
+
+
 Penso prenderò entrambe le alternative per fare dei test:
 - Buzzer: già presente nel kit esp32. 
 - [amplificatore](https://www.amazon.it/Heevhas-MAX98357-amplificatore-potenza-Raspberry/dp/B0DQZGTM59/ref=asc_df_B0DQZGTM59?mcid=e7e8165e64793b328a3650e5bcd503db&tag=googshopit-21&linkCode=df0&hvadid=734017324272&hvpos=&hvnetw=g&hvrand=7500481348439443693&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1008857&hvtargid=pla-2402587574830&psc=1&gad_source=1) (con header pins) + [speaker](https://www.amazon.it/Altoparlante-Magnete-Metallico-Altoparlanti-Multimediali/dp/B09MRK24PP/ref=asc_df_B09MRK24PP?mcid=b2edeea3c21b3a708193c0f724d16bf5&tag=googshopit-21&linkCode=df0&hvadid=700886612831&hvpos=&hvnetw=g&hvrand=13237305625243608970&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9198639&hvtargid=pla-1722129442517&psc=1&gad_source=1)
