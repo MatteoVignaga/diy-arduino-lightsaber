@@ -45,6 +45,8 @@ Ho anche trovato un sito su cui si possono combinare onde differenti per ottener
 2) [secondo tentativo](https://onlinetonegenerator.com/multiple-tone-generator.html?f[]=90&f[]=40&f[]=60&f[]=40&f[]=40&w[]=sq&w[]=sa&w[]=sq&w[]=tr&w[]=tr&v[]=42&v[]=37&v[]=31&v[]=100&v[]=100)
 Molto promettente, ma penso sia complesso implementare così tante sinusoidi.
 
+ATRENT: ottimo, strada giusta (per tutto intendo, approccio documentale+prototipale corretto)
+
 Purtroppo non sono riuscito a testare i dati accelerometrici perchè, nel maldestro tentativo di collegarlo, penso di averlo bruciato. Però vedendo online il tipo di dati che si ottiene, si potrebbe semplicemente variare frequenza dell'hum e della modulazione in base ai valori di accelerazione angolare. Devo solo capire come calcolare un'accelerazione generica a partire dal vettore tridimensionale dell'accelerazione.
 
 
