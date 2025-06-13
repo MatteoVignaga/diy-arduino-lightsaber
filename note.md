@@ -50,7 +50,9 @@ ATRENT: ottimo, strada giusta (per tutto intendo, approccio documentale+prototip
 
 MV: dopo una piccola pausa a causa di un esame, ho continuato a lavorare sul suono, ed ora si possono generare suoni complessi unendo onde differenti con una piccola classe che ho scritto, implementando i due hum complessi. Il risultato è molto migliore, lascio l'esempio nella directory [harmonized_hum](/harmonized_hum/). Ho anche usato la libreria arduino-audio-tools per facilitare l'utilizzo del protocollo. \
 Ho anche fatto vari test con l'mpu: al momento penso la cosa più semplice sarebbe prendere il valore più alto tra le 3 dimensioni e modulare l'amplitude (sostanzialmente il volume) di alcune delle onde dell'hum. Nei prossimi giorni unirò le due cose. \
+
 Side note: penso proverò a vedere se riesco ad effettuare una [Fourier Transform](https://en.wikipedia.org/wiki/Fourier_transform#Fourier_transform_on_function_spaces) su qualche suono vero di spade laser per vedere se riesco a scomporre il suono nelle sue frequenze, con il generatore che ho implementato sarebbe molto semplice unirle.
+ATRENT: ottima idea
 
 
 ## Fonti utili
