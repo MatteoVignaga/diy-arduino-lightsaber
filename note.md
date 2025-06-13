@@ -44,10 +44,13 @@ Ho anche trovato un sito su cui si possono combinare onde differenti per ottener
 1) [primo tentativo](https://onlinetonegenerator.com/multiple-tone-generator.html?f[]=99&f[]=81&f[]=120&f[]=130&f[]=40&f[]=44&w[]=si&w[]=si&w[]=si&w[]=sa&w[]=sa&w[]=sa&v[]=50&v[]=50&v[]=50&v[]=53&v[]=42&v[]=55)
 2) [secondo tentativo](https://onlinetonegenerator.com/multiple-tone-generator.html?f[]=90&f[]=40&f[]=60&f[]=40&f[]=40&w[]=sq&w[]=sa&w[]=sq&w[]=tr&w[]=tr&v[]=42&v[]=37&v[]=31&v[]=100&v[]=100)
 Molto promettente, ma penso sia complesso implementare così tante sinusoidi.
+Purtroppo non sono riuscito a testare i dati accelerometrici perchè, nel maldestro tentativo di collegarlo, penso di averlo bruciato. Però vedendo online il tipo di dati che si ottiene, si potrebbe semplicemente variare frequenza dell'hum e della modulazione in base ai valori di accelerazione angolare. Devo solo capire come calcolare un'accelerazione generica a partire dal vettore tridimensionale dell'accelerazione.
 
 ATRENT: ottimo, strada giusta (per tutto intendo, approccio documentale+prototipale corretto)
 
-Purtroppo non sono riuscito a testare i dati accelerometrici perchè, nel maldestro tentativo di collegarlo, penso di averlo bruciato. Però vedendo online il tipo di dati che si ottiene, si potrebbe semplicemente variare frequenza dell'hum e della modulazione in base ai valori di accelerazione angolare. Devo solo capire come calcolare un'accelerazione generica a partire dal vettore tridimensionale dell'accelerazione.
+MV: dopo una piccola pausa a causa di un esame, ho continuato a lavorare sul suono, ed ora si possono generare suoni complessi unendo onde differenti con una piccola classe che ho scritto, implementando i due hum complessi. Il risultato è molto migliore, lascio l'esempio nella directory [harmonized_hum](/harmonized_hum/). Ho anche usato la libreria arduino-audio-tools per facilitare l'utilizzo del protocollo. \
+Ho anche fatto vari test con l'mpu: al momento penso la cosa più semplice sarebbe prendere il valore più alto tra le 3 dimensioni e modulare l'amplitude (sostanzialmente il volume) di alcune delle onde dell'hum. Nei prossimi giorni unirò le due cose. \
+Side note: penso proverò a vedere se riesco ad effettuare una [Fourier Transform](https://en.wikipedia.org/wiki/Fourier_transform#Fourier_transform_on_function_spaces) su qualche suono vero di spade laser per vedere se riesco a scomporre il suono nelle sue frequenze, con il generatore che ho implementato sarebbe molto semplice unirle.
 
 
 ## Fonti utili
