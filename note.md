@@ -52,7 +52,13 @@ MV: dopo una piccola pausa a causa di un esame, ho continuato a lavorare sul suo
 Ho anche fatto vari test con l'mpu: al momento penso la cosa più semplice sarebbe prendere il valore più alto tra le 3 dimensioni e modulare l'amplitude (sostanzialmente il volume) di alcune delle onde dell'hum. Nei prossimi giorni unirò le due cose. \
 
 Side note: penso proverò a vedere se riesco ad effettuare una [Fourier Transform](https://en.wikipedia.org/wiki/Fourier_transform#Fourier_transform_on_function_spaces) su qualche suono vero di spade laser per vedere se riesco a scomporre il suono nelle sue frequenze, con il generatore che ho implementato sarebbe molto semplice unirle.
+
 ATRENT: ottima idea
+
+MV: ho unito lettura accelerometro + produzione suono, si trova tutto in [prototype1](/prototype1/). Ho lasciato 3 hums semplici ma abbastanza solidi. Per testarli, è necessario scommentarli e modificare la modulazione affinchè modifichi solo le onde giuste nell'array di onde sonore. \
+La lettura del mpu è lentina e creava problemi con l'audio, quindi l'ho "taskata" ad una frequenza molto più bassa. Il risultato mi soddisfa abbastanza, ma sto ancora lavorando sul trovare una sintetizzazione audio migliore.
+
+Mi è anche arrivata la striscia LED da 60 LED al metro, proverò ad integrare anche quella. I primi test li ho fatti alimentando solo 10 led con il pin VIN, successivamente spero di riuscire a collegarla tramite un caricatore normale, solo che non ho ben chiaro come fare a condividere il ground tra board e quello del caricatore. Immagino dovrei splittare il cavo?
 
 
 ## Fonti utili
