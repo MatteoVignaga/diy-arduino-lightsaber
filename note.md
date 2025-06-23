@@ -60,6 +60,11 @@ La lettura del mpu è lentina e creava problemi con l'audio, quindi l'ho "taskat
 
 Mi è anche arrivata la striscia LED da 60 LED al metro, proverò ad integrare anche quella. I primi test li ho fatti alimentando solo 10 led con il pin VIN, successivamente spero di riuscire a collegarla tramite un caricatore normale, solo che non ho ben chiaro come fare a condividere il ground tra board e quello del caricatore. Immagino dovrei splittare il cavo?
 
+MV: ho integrato anche la gestione del LED tramite la libreria FastLED, con un semplice bottone debounceato manualmente per cambiare colore. Il controllo è in una task apposita, volevo usare un'interrupt ma avrebbe complicato troppo il debouncing (non potendo usare millis() nell'ISR). \
+Ho anche fatto dei test sull'alimentazione della striscia LED: riesco ad alimentare 90 LED (1.50m, 75cm quando piegati) con luminosità 50 su 255, nonostante un set di milliampere massimo a 300, quindi è facilmente alimentabile tramite VIN.
+
+Dal punto di vista software, oltre a sintetizzare meglio l'hum, è rimasto solo un problema: i NACK I2C del mpu6050 creano una leggera interruzione nel suono, molto raramente portano anche al reboot, ma non riesco a risolvere. Lo stack assegnato alla task di lettura dovrebbe essere più che sufficiente, e la frequenza è relativamente bassa.
+
 
 ## Fonti utili
 cfr.
