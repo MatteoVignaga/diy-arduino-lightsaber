@@ -65,6 +65,14 @@ Ho anche fatto dei test sull'alimentazione della striscia LED: riesco ad aliment
 
 Dal punto di vista software, oltre a sintetizzare meglio l'hum, è rimasto solo un problema: i NACK I2C del mpu6050 creano una leggera interruzione nel suono, molto raramente portano anche al reboot, ma non riesco a risolvere. Lo stack assegnato alla task di lettura dovrebbe essere più che sufficiente, e la frequenza è relativamente bassa.
 
+Mentre aspettavo il tubo in plexiglass opaco ho continuato a pianificare l'assemblaggio, e sono arrivato a questa "blueprint":
+![](/img/Schematics%20per%20lightsaber.jpg)
+
+Dubbi di cui tenere traccia per quando ne parleremo:
+- quale colla utilizzare (non so se vadano bene tutte per componenti elettronici come il mpu6050)
+- quali morsetti ad innesto possano andare bene (se vanno bene, non sono sicuro nemmeno di quello)
+- sull'alimentazione dei LED, perchè il pin VIN come fonte non è esattamente una best practice (altrimenti si chiamerebbe VOUT)
+
 
 ## Fonti utili
 cfr.
