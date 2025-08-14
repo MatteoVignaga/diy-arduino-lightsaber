@@ -2,25 +2,30 @@
 
 Repository per il progetto del corso di Sistemi Embedded 2024/2025
 
-# Studio di fattibilità
+## Descrizione
+Il progetto consiste in una spada laser con LED indirizzabili e generazione del suono dinamica tramite il protocollo I2S e dati di un giroscopio.
+L'assemblaggio fisico ha preso ispirazione dal progetto di Mad Gyver: [fonte](https://www.instructables.com/Arduino-Based-Lightsaber-With-Light-and-Sound-Effe/).
 
-## Strumenti necessari
- - LED indirizzabili (con libreria FastLED o simili)
-    - 60led/metro (30 sono brutti da offuscare, 100+ richiedono troppa corrente) [AT: ragioniamo su quanti e che densità, magari ce la si fa]
- - Qualcosa per tenere rigidi i LED nel tubo di policarbonato [AT: quando smonto la mia faccio foto e vedi, avevo usato un profilo triangolare in legno]
- - Board che possa contenere gli audio (o componente per microSD) [AT: oppure generare i suoni in tempo reale!]
- - Sensore giroscopico/accelerometro per verificare movimenti della spada
- - Speaker (ed eventuale amplificatore, come usano in vari progetti)
- - Batterie ricaricabili [AT: per il prototipo la parte batteria/charger la terrei in secondo piano]
- - Componenti per caricare le batterie direttamente dalla spada (charging port + charger)
- - Pulsante on/off [AT: e configurazione effetti vari]
- - Tubi vari per manico + policarbonato OPACO (o al massimo trasparente, e forse si può usare carta vetrata per offuscare)
+## Materiali 
+ - una ESP32 flashata con il codice sorgente in ./complete_version
+ - uno speaker (consiglio almeno 3W) con amplificatore I2S-compatible (come un MAX98357A)
+ - un giroscopio (come un MPU6050)
+ - un pulsante
+ - un tubo idraulico ad innesto da 40mm, 20-30cm per l'elsa
+ - un tubo in plexiglass opaco da 40mm, 75cm per la "lama"
+ - una striscia da 150cm di LED indirizzabili (60LED/m, 5V)
+ - stuzzicadenti o bastoncini per tenere i LED al centro del tubo
 
- ## Potenziali problemi/concerns
-  - non ho ben capito gli schemi elettrici dei progetti (ci devo spendere più tempo)
-  - non ho mai saldato cose (ma c'è il lab apposta)
-  - l'"assemblaggio" sembra la parte più complessa del progetto, forse serve aggiungere qualcosa in più? [AT: la mia è assemblata con parti da impianto elettrico e idraulico, tutto a pressione]
-  - dove reperire i componenti: il progetto a https://www.instructables.com/Arduino-Based-Lightsaber-With-Light-and-Sound-Effe/ ha tutti link di alibaba, sono affidabili?
-  - forse altro a cui non ho ancora pensato
+Opzionali: morsetti ad innesto rapido (se non si vuole saldare cavi), cavi dupont da 40cm per comodità.
 
-Conclusione: richiede tempo e skills manuali ancora da sviluppare, ma da qualche parte dovrò pur iniziare. 
+
+## Risultato
+| ![](img/1000045170.jpg) | ![](img/1000045172.jpg) | ![](img/1000045173.jpg) |
+|-------------------------|-------------------------|-------------------------|
+
+## Possibili estensioni future
+Il progetto può essere esteso in vari modi, alcuni spunti utili:
+ - raffinare la correzione dell'audio in basi ai dati del giroscopio, magari con qualche tecnica PID;
+ - rendere il progetto wireless introducendo delle batterie ricaricabili;
+ - migliorare la riproduzione audio dividendo il carico di lavoro su 2 board che comunicano tra di loro;
+ - puramente estetico: stampare in 3D un manico più estetico, magari anche apribile per mettere mano al circuito senza dover disassemblare tutto;
